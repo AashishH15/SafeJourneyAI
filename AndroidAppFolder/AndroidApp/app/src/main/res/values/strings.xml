@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">AndroidFrontend</string>
+
+    <!-- Project Name -->
+    <string name="safeJourneyAI">Safe Journey AI</string>
+    <string name="safeJourneyAI2">Safe Journey AI 2.0</string>
+
+    <!-- Features Explanations -->
+    <string name="realTimeNavigation"> Automatically rerouting you if you stray from your path</string>
+    <string name="realTimeSafetyRatings"> A unique route is generated for you to get to your destination
+        safely following your preferences on safety and if any safety hazards are on your path</string>
+    <string name="avoidanceWaypoints">Select any specific areas that you would like to avoid</string>
+    <string name="hazardReporting"> You can report any road hazards such as potholes, accidents,
+        stopped cars, police, etc.</string>
+    <string name="safeWalk"> Ensuring your arrive to your destination safely from your parked car</string>
+
+    <!-- Simple Button Names -->
+    <string name="continueString">Continue</string>
+    <string name="registerMe">Register Me</string>
+    <string name="back">Back</string>
+    <string name="welcome">Welcome</string>
+    <string name="safe">Safe</string>
+    <string name="danger">Danger</string>
+    <string name="settings">Settings</string>
+    <string name="gas">Gas</string>
+
+    <!-- Other Text -->
+    <string name="welcomeText">Welcome to VW Safe Journey AI 2.0</string>
+    <string name="cellPhone">Cell Phone</string>
+    <string name="name">Name</string>
+    <string name="emergencyContactInfo">Emergency Contact Information</string>
+    <string name="whatWeOffer">What we offer...</string>
+    <string name="annArbor">Ann Arbor</string>
+    <string name="eastLansing">East Lansing</string>
+    <string name="endRoute">End Route</string>
+    <string name="route1">1 hr 4 min (64.3 miles)</string>
+    <string name="route2">1 hr 8 min (70.9 miles)</string>
+
+
+    <string name="snowflake_icon_description">Snowflake Icon</string>
+    <string name="place_autocomplete_query_hint">Search for places</string>
+    <string name="place_autocomplete_reverse_geocoding_error_message">Unable to locate selected coordinate</string>
+    <string name="place_autocomplete_selection_error">Error happened during request</string>
+    <string name="recenter">Recenter</string>"
+</resources>

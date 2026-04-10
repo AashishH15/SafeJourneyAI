@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Volkswagen Logo -->
+    <ImageView
+        android:id="@+id/volkswagenLogo"
+        android:layout_width="101dp"
+        android:layout_height="96dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="150dp"
+        android:layout_marginTop="50dp"
+        android:src="@drawable/ic_volkswagen_logo" />
+
+    <!-- Welcome Text -->
+    <TextView
+        android:id="@+id/safeJourneyText"
+        android:layout_width="300dp"
+        android:layout_height="85dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="125dp"
+        android:layout_marginTop="170dp"
+        android:text="@string/welcomeText"
+        android:textAlignment="center"
+        android:textColor="#001E50"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+    <!-- What we offer text -->
+    <TextView
+        android:id="@+id/offerText"
+        android:layout_width="200dp"
+        android:layout_height="30dp"
+        android:layout_centerHorizontal="false"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="260dp"
+        android:text="@string/whatWeOffer"
+        android:textColor="#001E50"
+        android:textSize="24sp" />
+
+    <!-- Real Time Navigation Explanation -->
+    <TextView
+        android:id="@+id/realTimeNavText"
+        android:layout_width="350dp"
+        android:layout_height="55dp"
+        android:layout_alignParentRight="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="125dp"
+        android:layout_marginTop="300dp"
+        android:text="@string/realTimeNavigation"
+        android:textAlignment="textStart"
+        android:textColor="#001E50"
+        android:textSize="20sp" />
+
+    <!-- Real Time Navigation Icon -->
+    <ImageView
+        android:id="@+id/realTimeNavImage"
+        android:layout_width="72dp"
+        android:layout_height="59dp"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="300dp"
+        android:src="@drawable/ic_real_time_navigation" />
+
+    <!-- Real Time Safety Ratings Explanation -->
+    <TextView
+        android:id="@+id/realTimeSafetyRatingsText"
+        android:layout_width="350dp"
+        android:layout_height="125dp"
+        android:layout_alignParentRight="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="125dp"
+        android:layout_marginTop="370dp"
+        android:text="@string/realTimeSafetyRatings"
+        android:textAlignment="textStart"
+        android:textColor="#001E50"
+        android:textSize="20sp" />
+
+    <!-- Real Time Safety Ratings Icon -->
+    <ImageView
+        android:id="@+id/realTimeSafetyRatingsImage"
+        android:layout_width="72dp"
+        android:layout_height="59dp"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="400dp"
+        android:src="@drawable/ic_real_time_safety_rating" />
+
+    <!-- Avoidance Waypoints Explanation -->
+    <TextView
+        android:id="@+id/avoidanceWaypointsText"
+        android:layout_width="350dp"
+        android:layout_height="55dp"
+        android:layout_alignParentRight="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="125dp"
+        android:layout_marginTop="510dp"
+        android:text="@string/avoidanceWaypoints"
+        android:textAlignment="textStart"
+        android:textColor="#001E50"
+        android:textSize="20sp" />
+
+    <!-- Avoidance Waypoints Icon -->
+    <ImageView
+        android:id="@+id/avoidanceWaypointImage"
+        android:layout_width="72dp"
+        android:layout_height="59dp"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="510dp"
+        android:src="@drawable/ic_avoidance_waypoint" />
+
+    <!-- Hazard Reporting Explanation -->
+    <TextView
+        android:id="@+id/hazardReportingText"
+        android:layout_width="350dp"
+        android:layout_height="95dp"
+        android:layout_alignParentRight="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="125dp"
+        android:layout_marginTop="570dp"
+        android:text="@string/hazardReporting"
+        android:textAlignment="textStart"
+        android:textColor="#001E50"
+        android:textSize="20sp" />
+
+    <!-- Hazard Reporting Icon -->
+    <ImageView
+        android:id="@+id/imageView8"
+        android:layout_width="68dp"
+        android:layout_height="65dp"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="590dp"
+        android:src="@drawable/ic_hazard" />
+
+    <!-- Safe Walk Explanation -->
+    <TextView
+        android:id="@+id/safeWalkText"
+        android:layout_width="350dp"
+        android:layout_height="85dp"
+        android:layout_alignParentRight="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="125dp"
+        android:layout_marginTop="670dp"
+        android:text="@string/safeWalk"
+        android:textAlignment="textStart"
+        android:textColor="#001E50"
+        android:textSize="20sp" />
+
+    <!-- Safe Walk Icon -->
+    <ImageView
+        android:id="@+id/safeWalkImage"
+        android:layout_width="72dp"
+        android:layout_height="59dp"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="680dp"
+        android:src="@drawable/ic_walking" />
+
+    <!-- Register Me Button -->
+    <Button
+        android:id="@+id/registerMeButton"
+        android:layout_width="174dp"
+        android:layout_height="69dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="800dp"
+        android:backgroundTint="#001E50"
+        android:text="@string/registerMe"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textAllCaps="false"/>
+
+
+</RelativeLayout>

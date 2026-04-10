@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- IDK why this is here, probably can delete -->
+    <androidx.compose.ui.platform.ComposeView
+        android:id="@+id/compose_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+    <!-- Top UI Box -->
+    <View
+        android:id="@+id/view"
+        android:layout_width="wrap_content"
+        android:layout_height="250dp"
+        android:background="#80152247" />
+
+    <!-- Bottom UI Box -->
+    <View
+        android:id="@+id/view2"
+        android:layout_width="wrap_content"
+        android:layout_height="200dp"
+        android:background="#80152247"
+        android:layout_marginTop="730dp"/>
+
+    <!-- First search bar (Ann Arbor) -->
+    <View
+        android:id="@+id/view3"
+        android:layout_width="235dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="90dp"
+        android:background="@drawable/rounded_corners"
+        android:layout_centerHorizontal="true" />
+
+    <!-- Ann Arbor Text -->
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="100dp"
+        android:layout_marginTop="100dp"
+        android:text="@string/annArbor"
+        android:textColor="#001E50"
+        android:textSize="20sp" />
+
+    <!-- Second search Bar (East Lansing) -->
+    <View
+        android:id="@+id/view4"
+        android:layout_width="235dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="150dp"
+        android:background="@drawable/rounded_corners"
+        android:layout_centerHorizontal="true"/>
+
+    <!-- East Lansing Text -->
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="100dp"
+        android:layout_marginTop="160dp"
+        android:text="@string/eastLansing"
+        android:textColor="#001E50"
+        android:textSize="20sp" />
+
+    <!-- Volkswagen Logo -->
+    <ImageView
+        android:id="@+id/volkswagenLogo"
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="45dp"
+        android:src="@drawable/ic_volkswagen_logo" />
+
+    <!-- End Route Button -->
+    <Button
+        android:id="@+id/endRouteButton"
+        android:layout_width="wrap_content"
+        android:layout_height="30dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="210dp"
+        android:text="@string/endRoute"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/rounded_buttoncorners"
+        android:textAllCaps="false"/>
+
+    <!-- Destination Icon (pin) -->
+    <ImageView
+        android:id="@+id/pinImageView"
+        android:layout_width="wrap_content"
+        android:layout_height="50dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="150dp"
+        android:src="@drawable/ic_pinpoint" />
+
+    <!-- Circle Icon -->
+    <ImageView
+        android:id="@+id/CircleImageView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="90dp"
+        android:src="@drawable/ic_circle" />
+
+    <!-- Arrow Icon -->
+    <ImageView
+        android:id="@+id/arrowImageView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="125dp"
+        android:rotation="90"
+        android:src="@drawable/ic_arrow" />
+
+    <!-- Arrow Icon (for swapping locations) -->
+    <ImageView
+        android:id="@+id/arrowImageView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="325dp"
+        android:layout_marginTop="125dp"
+        android:src="@drawable/ic_arrow"
+        android:rotation="90"/>
+
+    <!-- Arrow Icon (for swapping locations) -->
+    <ImageView
+        android:id="@+id/arrowImageView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="335dp"
+        android:layout_marginTop="125dp"
+        android:src="@drawable/ic_arrow"
+        android:rotation="270"/>
+
+    <!-- First route option data -->
+    <TextView
+        android:id="@+id/routeOneText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="75dp"
+        android:layout_marginTop="775dp"
+        android:text="@string/route1"
+        android:textAlignment="viewStart"
+        android:textColor="#001E50"
+        android:textSize="20sp"
+        android:textStyle="bold"/>
+
+    <!-- Safe Text/Icon? -->
+    <TextView
+        android:layout_width="50dp"
+        android:layout_height="35dp"
+        android:background="@drawable/rounded_safe"
+        android:text="@string/safe"
+        android:textColor="#FFFFFF"
+        android:padding="8dp"
+        android:gravity="center"
+        android:layout_marginTop="770dp"
+        android:layout_marginStart="345dp"/>
+
+    <!-- Second route option data -->
+    <TextView
+        android:id="@+id/routeTwoText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="75dp"
+        android:layout_marginTop="830dp"
+        android:text="@string/route2"
+        android:textAlignment="viewStart"
+        android:textColor="#001E50"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- Danger Text/Icon? -->
+    <TextView
+        android:layout_width="75dp"
+        android:layout_height="35dp"
+        android:background="@drawable/rounded_buttoncorners"
+        android:text="@string/danger"
+        android:textColor="#FFFFFF"
+        android:padding="8dp"
+        android:gravity="center"
+        android:layout_marginTop="825dp"
+        android:layout_marginStart="325dp"/>
+
+    <!-- Route Selector -->
+    <View
+        android:id="@+id/view10"
+        android:layout_width="360dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="768dp"
+        android:background="@drawable/rounded_rect_frame" />
+
+</RelativeLayout>

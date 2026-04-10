@@ -1,0 +1,26 @@
+# Environment and secret files
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Local machine settings
+local.properties
+**/local.properties
+
+# Android secret resource files
+**/res/values/mapbox_access_token.xml
+**/res/values/secrets.xml
+
+# Python virtual environments
+.venv/
+venv/
+**/.venv/
+**/venv/
+
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Large dataset excluded from GitHub push limit
+Backend/app/data/RMS_Crime_Incidents_detroit.csv

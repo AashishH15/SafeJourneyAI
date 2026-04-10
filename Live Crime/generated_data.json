@@ -1,0 +1,493 @@
+[
+    {
+      "poster": "Cassie Schumaker",
+      "timestamp": "5:50pm",
+      "date": "2/17/25",
+      "message": "196EB between Whitneyville Rd & M6 near Cascade Township Hall - Vehicle struck a guardrail and is now in the median. Cascade FD enroute."
+    },
+    {
+      "poster": "Katie Schumaker",
+      "timestamp": "8:18pm",
+      "date": "2/17/25",
+      "message": "US 131 Southbound, north of 28th near Western Michigan University - Vehicle crashed into the median. Unknown injuries. Wyoming Fire responding."
+    },
+    {
+      "poster": "Spencer Powell",
+      "timestamp": "9:02pm",
+      "date": "2/17/25",
+      "message": "March St. / Cross of E Stockbridge Ave, Kalamazoo City near the Kalamazoo Institute of Arts - Med 1 incident. In route for a 56-year-old male feeling altered. Fire & EMS in route."
+    },
+    {
+      "poster": "Michael O'Brien",
+      "timestamp": "6:30am",
+      "date": "2/17/25",
+      "message": "I-94 Eastbound near Detroit (near the Renaissance Center) - Multi-vehicle collision. Several vehicles involved. EMS and Police responding."
+    },
+    {
+      "poster": "Emily Peterson",
+      "timestamp": "7:15pm",
+      "date": "2/17/25",
+      "message": "Grand River Ave, Ann Arbor near the University of Michigan - Single vehicle accident. Car spun out on wet road. No injuries reported. State Police en route."
+    },
+    {
+      "poster": "David Johnson",
+      "timestamp": "10:45pm",
+      "date": "2/17/25",
+      "message": "US-23 near Flint (near Mott Community College) - Vehicle rollover reported. Driver extricated by Fire. EMS assisting."
+    },
+    {
+      "poster": "Linda Miller",
+      "timestamp": "2:05am",
+      "date": "2/17/25",
+      "message": "I-75 North near Saginaw (near the Castle Museum of Saginaw County History) - Accident involving a pickup. Vehicle slid into median. Minor injuries. Road closed."
+    },
+    {
+      "poster": "Robert Brown",
+      "timestamp": "1:50pm",
+      "date": "2/17/25",
+      "message": "Battle Creek, I-94 Westbound Exit near Kellogg's Cereal City USA - Truck collision with guardrail. Fire unit on scene."
+    },
+    {
+      "poster": "Jessica Davis",
+      "timestamp": "11:30am",
+      "date": "2/17/25",
+      "message": "Downtown Detroit, Woodward Ave near the Fox Theatre - Pedestrian struck by vehicle. Critical condition. EMS in response."
+    },
+    {
+      "poster": "Kevin Smith",
+      "timestamp": "3:20pm",
+      "date": "2/17/25",
+      "message": "US 131 North near Kalamazoo near Western Michigan University - Vehicle collision with median barrier. Several injuries reported. Police investigating."
+    },
+    {
+      "poster": "Amanda Thompson",
+      "timestamp": "4:10pm",
+      "date": "2/17/25",
+      "message": "Lansing, Capitol Ave near the Michigan State Capitol - Structure fire reported at a residential building. Fire and EMS en route."
+    },
+    {
+      "poster": "Brandon Lee",
+      "timestamp": "9:45pm",
+      "date": "2/17/25",
+      "message": "Flint, I-69 Southbound near the Flint Cultural Center - Motorcycle accident. Rider sustained minor injuries. Police on scene."
+    },
+    {
+      "poster": "Samantha Green",
+      "timestamp": "8:55am",
+      "date": "2/17/25",
+      "message": "Grand Rapids, 3rd St near Frederik Meijer Gardens & Sculpture Park - Vehicle side-swipe incident. No injuries. Cleanup in progress."
+    },
+    {
+      "poster": "Jason Moore",
+      "timestamp": "12:05am",
+      "date": "2/17/25",
+      "message": "Detroit, Cass Ave near Eastern Market - Reported assault in a parking lot. Multiple witnesses. Police investigating."
+    },
+    {
+      "poster": "Karen White",
+      "timestamp": "6:45pm",
+      "date": "2/17/25",
+      "message": "Ann Arbor, State St near The Ark - Car fire on the roadside. Fire department responding. Evacuations underway."
+    },
+    {
+      "poster": "Steven Garcia",
+      "timestamp": "7:30am",
+      "date": "2/17/25",
+      "message": "I-96 West near Battle Creek (near Kellogg's Cereal City USA) - Traffic accident with minor injuries. Accident clearance in progress. EMS dispatched."
+    },
+    {
+      "poster": "Nicole Martinez",
+      "timestamp": "10:15pm",
+      "date": "2/17/25",
+      "message": "Midland, Market St near Dow Diamond - Vehicle collision at intersection. Two cars involved. Injuries unknown. Police responding."
+    },
+    {
+      "poster": "Brian Wilson",
+      "timestamp": "5:05pm",
+      "date": "2/17/25",
+      "message": "I-75 South near Lansing (near the Michigan State Capitol) - SUV hit guardrail and is now in the median. Traffic backup. State Police en route."
+    },
+    {
+      "poster": "Ashley Robinson",
+      "timestamp": "11:50pm",
+      "date": "2/17/25",
+      "message": "Flint, University Ave near Flint Institute of Arts - Vehicle crashed into a ditch. No apparent injuries. Recovery truck arriving."
+    },
+    {
+      "poster": "Eric Clark",
+      "timestamp": "3:35pm",
+      "date": "2/17/25",
+      "message": "Detroit, 8 Mile Rd near 8 Mile Diner - Two-car collision. Minor injuries reported. EMS and tow trucks on scene."
+    },
+    {
+      "poster": "Megan Lewis",
+      "timestamp": "2:20am",
+      "date": "2/17/25",
+      "message": "Grand Rapids, I-196 West near Van Andel Arena - Truck jackknifed on icy road. Heavy traffic delays. Emergency services alerted."
+    },
+    {
+      "poster": "Ryan Walker",
+      "timestamp": "8:05pm",
+      "date": "2/17/25",
+      "message": "US 23 South near Port Huron (near the Blue Water Bridge) - Vehicle collision with debris on road. Road blocked. Police investigating."
+    },
+    {
+      "poster": "Brittany Hall",
+      "timestamp": "6:55am",
+      "date": "2/17/25",
+      "message": "Lansing, M-43 near the Lansing River Trail - Car struck a tree on the shoulder. Minor injuries. EMS and Fire responding."
+    },
+    {
+      "poster": "Justin Allen",
+      "timestamp": "7:40pm",
+      "date": "2/17/25",
+      "message": "Ann Arbor, Main St near The Diag - Vehicle lost control and hit a sign. No injuries reported. Cleanup ongoing."
+    },
+    {
+      "poster": "Courtney Young",
+      "timestamp": "9:10am",
+      "date": "2/17/25",
+      "message": "Detroit, I-75 Southbound Exit near Cobo Center - Multiple vehicle pile-up reported. Significant delays. Police and EMS responding."
+    },
+    {
+      "poster": "Joshua King",
+      "timestamp": "1:25pm",
+      "date": "2/17/25",
+      "message": "Flint, Saginaw St near Flint Farmers Market - Car skidded on wet pavement. Minor injuries reported. Investigation in progress."
+    },
+    {
+      "poster": "Rachel Scott",
+      "timestamp": "4:55pm",
+      "date": "2/17/25",
+      "message": "Kalamazoo, Portage Ave near the Kalamazoo Public Library - Single car accident, vehicle off road. No injuries. Recovery in process."
+    },
+    {
+      "poster": "Anthony Adams",
+      "timestamp": "10:30am",
+      "date": "2/17/25",
+      "message": "Grand Rapids, I-196 East near Frederik Meijer Gardens & Sculpture Park - Vehicle collision with median barrier. Injuries unknown. EMS en route."
+    },
+    {
+      "poster": "Lauren Nelson",
+      "timestamp": "8:40pm",
+      "date": "2/17/25",
+      "message": "Lansing, Cedar St near Lansing City Hall - Fire reported at a small business. Firefighters on scene. No injuries reported."
+    },
+    {
+      "poster": "Thomas Hill",
+      "timestamp": "11:15pm",
+      "date": "2/17/25",
+      "message": "Detroit, Woodward Ave near Fox Theatre - Assault reported near a downtown bar. Police on scene. Witnesses interviewed."
+    },
+    {
+      "poster": "Heather Moore",
+      "timestamp": "5:25pm",
+      "date": "2/17/25",
+      "message": "Flint, I-69 Northbound near Flint Cultural Center - Car collided with a barrier. Airbag deployed. EMS assessing injuries."
+    },
+    {
+      "poster": "Patrick Rivera",
+      "timestamp": "2:50am",
+      "date": "2/17/25",
+      "message": "Ann Arbor, Nichols Rd near University of Michigan Hospital - Motor vehicle accident in low visibility conditions. Minor injuries reported."
+    },
+    {
+      "poster": "Sarah Edwards",
+      "timestamp": "7:10pm",
+      "date": "2/17/25",
+      "message": "Kalamazoo, West Main St near the Kalamazoo Downtown Historic District - Reported theft in a parking lot. Multiple witnesses. Police responding."
+    },
+    {
+      "poster": "Benjamin Hughes",
+      "timestamp": "6:05am",
+      "date": "2/17/25",
+      "message": "Grand Rapids, 28th St near Grand Rapids Art Museum - Two-car collision; one vehicle struck a light pole. Minor injuries. EMS on scene."
+    },
+    {
+      "poster": "Danielle Carter",
+      "timestamp": "8:20am",
+      "date": "2/17/25",
+      "message": "Lansing, I-96 Eastbound near the Michigan State Capitol - Minor fender-bender reported. No injuries. Officers investigating."
+    },
+    {
+      "poster": "Mark Phillips",
+      "timestamp": "4:30pm",
+      "date": "2/17/25",
+      "message": "Detroit, M-1 near Comerica Park - Commercial truck involved in an accident. Fire department en route. Road closure imminent."
+    },
+    {
+      "poster": "Michelle Stewart",
+      "timestamp": "10:05pm",
+      "date": "2/17/25",
+      "message": "Flint, Cedar Rd near Flint Cultural Center - Vehicle skid on icy road. Traffic slowing. EMS responding."
+    },
+    {
+      "poster": "Alexander Morris",
+      "timestamp": "12:40am",
+      "date": "2/17/25",
+      "message": "Ann Arbor, Hill St near Ann Arbor Hands-On Museum - Accident involving a sedan and motorcycle. Moderate injuries reported. Police en route."
+    },
+    {
+      "poster": "Amber Rogers",
+      "timestamp": "7:55pm",
+      "date": "2/17/25",
+      "message": "Kalamazoo, Division Ave near Kalamazoo Center for the Arts - Vehicle collided with a roadside barrier. No injuries reported. Investigation ongoing."
+    },
+    {
+      "poster": "Samuel Reed",
+      "timestamp": "3:15pm",
+      "date": "2/17/25",
+      "message": "Detroit, I-75 Northbound near Renaissance Center - Accident involving a sports car and SUV. Minor injuries. EMS and tow trucks responding."
+    },
+    {
+      "poster": "Rebecca Cox",
+      "timestamp": "5:50am",
+      "date": "2/17/25",
+      "message": "Grand Rapids, I-196 East near Frederik Meijer Gardens & Sculpture Park - Vehicle accident on an icy roadway. Multiple vehicles involved. Rescue teams alerted."
+    },
+    {
+        "poster": "Timothy Ward",
+        "timestamp": "9:35pm",
+        "date": "2/17/25",
+        "message": "Lansing, Michigan Ave - Fire alarm triggered in the commercial district. Firefighters en route. Evacuations underway."
+      },
+      {
+        "poster": "Cynthia Murphy",
+        "timestamp": "2:45pm",
+        "date": "2/17/25",
+        "message": "Flint, Hoover St - Hit-and-run incident reported. Witnesses present. Police investigating."
+      },
+      {
+        "poster": "Adam Bell",
+        "timestamp": "1:05am",
+        "date": "2/17/25",
+        "message": "Ann Arbor, Washtenaw Ave - Car crash with minimal damage. No injuries reported. Towing service on route."
+      },
+      {
+        "poster": "Stephanie Cooper",
+        "timestamp": "8:00am",
+        "date": "2/17/25",
+        "message": "Detroit, 8 Mile Rd - Vehicle fire in a parking lot. Fire department responding. Evacuation in progress."
+      },
+      {
+        "poster": "Eric Richardson",
+        "timestamp": "6:20pm",
+        "date": "2/17/25",
+        "message": "Grand Rapids, I-196 West - Multi-vehicle accident. Several injuries reported. Emergency services responding."
+      },
+      {
+        "poster": "Olivia Howard",
+        "timestamp": "11:05pm",
+        "date": "2/17/25",
+        "message": "Kalamazoo, College Ave - Single vehicle crash. Driver disoriented. EMS and police on scene."
+      },
+      {
+        "poster": "Jonathan Peterson",
+        "timestamp": "4:50am",
+        "date": "2/17/25",
+        "message": "Flint, Downtown - Assault reported outside a convenience store. Minor injuries. Officers responding."
+      },
+      {
+        "poster": "Victoria Simmons",
+        "timestamp": "2:30pm",
+        "date": "2/17/25",
+        "message": "Ann Arbor, Packard St - Car struck a barrier in wet conditions. Minor injuries. Cleanup underway."
+      },
+      {
+        "poster": "Christopher Foster",
+        "timestamp": "9:00am",
+        "date": "2/17/25",
+        "message": "Detroit, Gratiot Ave - Vehicle collided with a truck. Heavy traffic delays. EMS and police en route."
+      },
+      {
+        "poster": "Debby Nast Sharkey",
+        "timestamp": "7:35pm",
+        "date": "2/17/25",
+        "message": "Southwest Detroit - Administrators, hopefully it's ok to share this. It's in regards to the flooding in Southwest Detroit last night. Mayor Dugan is putting people up in hotels for now but they can't take their pets. You could probably get your kennel back when people go back home. Thank you."
+      },
+      {
+        "poster": "Gabby Sloan",
+        "timestamp": "8:05pm",
+        "date": "2/17/25",
+        "message": "Detroit - ISO: dog crates asap! Detroit animal shelter is in need for fosters after the water main break and need crates asap."
+      },
+      {
+        "poster": "Jameson Ray",
+        "timestamp": "6:45pm",
+        "date": "2/17/25",
+        "message": "Grand Rapids - Public Notice: The community center is temporarily closed due to severe water leakage from last night's main break. Please check the city website for updates."
+      },
+      {
+        "poster": "Melissa Carter",
+        "timestamp": "5:50pm",
+        "date": "2/17/25",
+        "message": "Lansing - Heads up everyone: There’s been a major power outage in Lansing following a downed transformer incident. Emergency accommodations may be available at designated shelters."
+      },
+      {
+        "poster": "Daniela Perez",
+        "timestamp": "8:20am",
+        "date": "2/17/25",
+        "message": "Ann Arbor - Update: Unexpected heavy rain has caused minor flooding on several streets in Ann Arbor. Please avoid low-lying areas and drive safely."
+      },
+      {
+        "poster": "Travis Brown",
+        "timestamp": "3:10pm",
+        "date": "2/17/25",
+        "message": "Flint - Community Alert: A water main break near downtown Flint has affected several blocks. Utility crews are on-site and local pet shelters are asking for volunteers."
+      },
+      {
+        "poster": "Linda James",
+        "timestamp": "11:15am",
+        "date": "2/17/25",
+        "message": "Kalamazoo - PSA: A gas leak has been reported on the outskirts of Kalamazoo. Residents are advised to evacuate the immediate area until officials secure the site."
+      },
+      {
+        "poster": "Robert Fields",
+        "timestamp": "12:30pm",
+        "date": "2/17/25",
+        "message": "Saginaw - Announcement: Due to severe weather last night, several neighborhoods in Saginaw experienced flooding. City cleanup crews are active. Please report any hazards immediately."
+      },
+      {
+        "poster": "Karen Smith",
+        "timestamp": "9:40am",
+        "date": "2/17/25",
+        "message": "Battle Creek - Attention: Heavy storms have led to significant water accumulation in parts of Battle Creek. Emergency services are coordinating rescue efforts. Stay tuned for updates."
+      },
+      {
+        "poster": "Emily Adams",
+        "timestamp": "4:55pm",
+        "date": "2/17/25",
+        "message": "Midland - Urgent: Multiple roads in Midland have been affected by a sudden water main break. Officials advise commuters to seek alternative routes until further notice."
+      },
+        {
+          "poster": "Detective Mark",
+          "timestamp": "11:45pm",
+          "date": "2/17/25",
+          "message": "Detroit, Downtown - Homicide reported: A body was found in an alley off Woodward Ave. Investigations suggest gang involvement and officers are canvassing the area for witnesses."
+        },
+        {
+          "poster": "Officer Ryan",
+          "timestamp": "1:30am",
+          "date": "2/17/25",
+          "message": "Flint, I-69 vicinity - Armed robbery and shooting: A convenience store was attacked with gunfire exchanged, resulting in multiple injuries. The suspect is still at large."
+        },
+        {
+          "poster": "Reporter Kelly",
+          "timestamp": "10:05pm",
+          "date": "2/17/25",
+          "message": "Grand Rapids, Riverside - Hostage situation: An armed suspect has taken several hostages at a local bank. Negotiations are currently underway with law enforcement."
+        },
+        {
+          "poster": "NewsAlert",
+          "timestamp": "2:15am",
+          "date": "2/17/25",
+          "message": "Lansing, Capitol Blvd - Kidnapping: A child was abducted from a public park. Authorities are actively searching for clues and urging anyone with information to come forward."
+        },
+        {
+          "poster": "Community Watch",
+          "timestamp": "8:00pm",
+          "date": "2/17/25",
+          "message": "Ann Arbor, Main St - Mass assault: A violent mob attack on a group of pedestrians resulted in several serious injuries. Emergency services have been deployed to the scene."
+        },
+        {
+          "poster": "CrimeStoppers",
+          "timestamp": "3:40am",
+          "date": "2/17/25",
+          "message": "Saginaw, Riverfront - Multiple homicides: Several bodies were discovered near an abandoned warehouse. Early evidence points to possible ties with a drug trafficking ring."
+        },
+        {
+          "poster": "Officer Daniels",
+          "timestamp": "5:20pm",
+          "date": "2/17/25",
+          "message": "Kalamazoo, Elm St - Active shooter: Gunshots erupted in a busy shopping district. Casualties have been reported and SWAT teams are now on the scene."
+        },
+        {
+          "poster": "WitnessReport",
+          "timestamp": "7:55pm",
+          "date": "2/17/25",
+          "message": "Battle Creek, Downtown - Bomb threat: A suspicious package was reported at a government building, prompting an immediate evacuation. The bomb squad is currently investigating the scene."
+        },
+        {
+          "poster": "MetroPD",
+          "timestamp": "9:30pm",
+          "date": "2/17/25",
+          "message": "Midland, Central Ave - Sexual assault: A brutal assault was reported in a secluded area. The victim is hospitalized and police have launched a full-scale investigation."
+        },
+        {
+          "poster": "StateAlert",
+          "timestamp": "12:50am",
+          "date": "2/17/25",
+          "message": "Port Huron, Waterfront - Organized crime: An assassination linked to a mafia dispute has been reported, prompting increased patrols and a citywide investigation into organized criminal activity."
+        },
+        {
+            "poster": "RandomUser123",
+            "timestamp": "3:12pm",
+            "date": "2/17/25",
+            "location": "Unknown",
+            "message": "Lol, is this even a real post? I was just scrolling."
+          },
+          {
+            "poster": "SpamBot42",
+            "timestamp": "1:01am",
+            "date": "2/17/25",
+            "location": "N/A",
+            "message": "Visit my website for free giveaways! Click the link in my bio."
+          },
+          {
+            "poster": "ChattyCathy",
+            "timestamp": "12:00pm",
+            "date": "2/17/25",
+            "location": "Nowhere",
+            "message": "This post is totally off-topic. Why are we even here?"
+          },
+          {
+            "poster": "MemeMaster",
+            "timestamp": "4:44pm",
+            "date": "2/17/25",
+            "location": "Somewhere",
+            "message": "Check out this hilarious meme! Not really related, but it made me laugh."
+          },
+          {
+            "poster": "JustSaying",
+            "timestamp": "6:33am",
+            "date": "2/17/25",
+            "location": "N/A",
+            "message": "Saw a squirrel doing something weird today. Anyone else?"
+          },
+          {
+            "poster": "OffTopicRant",
+            "timestamp": "8:22pm",
+            "date": "2/17/25",
+            "location": "Internet",
+            "message": "Does anyone else think the weather is just bizarre lately? Totally random post."
+          },
+          {
+            "poster": "ConfusedUser",
+            "timestamp": "10:00pm",
+            "date": "2/17/25",
+            "location": "",
+            "message": "Wait... why am I posting here? This doesn't belong in the crime feed."
+          },
+          {
+            "poster": "IrrelevantPost",
+            "timestamp": "11:11am",
+            "date": "2/17/25",
+            "location": "Nowhere",
+            "message": "I have no idea why I hit 'post'. This is just noise."
+          },
+          {
+            "poster": "RandomThought",
+            "timestamp": "2:02pm",
+            "date": "2/17/25",
+            "location": "N/A",
+            "message": "Just a random thought: pizza is life. Not related to any incident."
+          },
+          {
+            "poster": "OopsIDidItAgain",
+            "timestamp": "5:55pm",
+            "date": "2/17/25",
+            "location": "Unknown",
+            "message": "Accidental post. Please ignore this junk entry."
+          }
+      ]      
+  

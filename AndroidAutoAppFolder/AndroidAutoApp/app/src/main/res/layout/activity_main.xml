@@ -1,0 +1,249 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:mapbox="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- ComposeView with transparent background -->
+    <androidx.compose.ui.platform.ComposeView
+        android:id="@+id/compose_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent" />
+
+
+    <!-- XML layout content -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <!-- Your existing XML layout views -->
+        <!--<Button
+            android:id="@+id/deleteWaypointButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:hapticFeedbackEnabled="true"
+            android:text="Delete Avoidance Waypoint"
+            android:translationX="25dp"
+            android:translationY="650dp" />
+
+        <Button
+            android:id="@+id/avoidWaypointButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:hapticFeedbackEnabled="true"
+            android:text="Create Avoidance Waypoint"
+            android:translationX="25dp"
+            android:translationY="600dp" />
+
+        <Button
+            android:id="@+id/rerouteButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:hapticFeedbackEnabled="true"
+            android:text="Reroute"
+            android:translationX="25dp"
+            android:translationY="550dp" />
+
+        <Button
+            android:id="@+id/startNav"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Start Route"
+            android:translationX="275dp"
+            android:translationY="650dp" />-->
+
+        <com.mapbox.maps.MapView
+            android:id="@+id/mapView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hapticFeedbackEnabled="true"
+            mapbox:mapbox_cameraTargetLat="40.73581"
+            mapbox:mapbox_cameraTargetLng="-73.99155"
+            mapbox:mapbox_cameraZoom="11">
+
+        </com.mapbox.maps.MapView>
+
+        <!--<View
+            android:id="@+id/view"
+            android:layout_width="wrap_content"
+            android:layout_height="250dp"
+            android:background=" #BEC8C4C4" />-->
+
+        <!--<View
+            android:id="@+id/view2"
+            android:layout_width="wrap_content"
+            android:layout_height="200dp"
+            android:layout_marginTop="730dp"
+            android:background=" #BEC8C4C4" />-->
+
+        <!--<View
+            android:id="@+id/view3"
+            android:layout_width="235dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="90dp"
+            android:background="@drawable/rounded_corners"
+            android:layout_centerHorizontal="true" />-->
+
+        <!--<TextView
+            android:id="@+id/textView2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="100dp"
+            android:layout_marginTop="100dp"
+            android:text="Your Location"
+            android:textColor="#001E50"
+            android:textSize="20sp" />-->
+
+        <!--<View
+            android:id="@+id/view4"
+            android:layout_width="235dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="150dp"
+            android:background="@drawable/rounded_corners"
+            android:layout_centerHorizontal="true"/>-->
+
+        <!--<TextView
+            android:id="@+id/textView3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="100dp"
+            android:layout_marginTop="160dp"
+            android:text="Akers Hall"
+            android:textColor="#001E50"
+            android:textSize="20sp" />-->
+
+        <!--<ImageView
+            android:id="@+id/imageView4"
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="45dp"
+            android:src="@drawable/ic_volkswagen_logo" />-->
+
+        <!--<ImageView
+            android:id="@+id/imageView"
+            android:layout_width="wrap_content"
+            android:layout_height="50dp"
+            android:layout_marginStart="40dp"
+            android:layout_marginTop="150dp"
+            android:src="@drawable/ic_pinpoint" />-->
+
+        <!--<ImageView
+            android:id="@+id/imageView3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="40dp"
+            android:layout_marginTop="90dp"
+            android:src="@drawable/ic_circle" />-->
+
+        <!--<ImageView
+            android:id="@+id/imageView2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="40dp"
+            android:layout_marginTop="125dp"
+            android:rotation="90"
+            android:src="@drawable/ic_arrow" />-->
+
+        <!--<ImageView
+            android:id="@+id/imageView5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="325dp"
+            android:layout_marginTop="125dp"
+            android:src="@drawable/ic_arrow"
+            android:rotation="90"/>-->
+        <!--<ImageView
+            android:id="@+id/imageView6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="335dp"
+            android:layout_marginTop="125dp"
+            android:src="@drawable/ic_arrow"
+            android:rotation="270"/>-->
+
+        <!--<TextView
+            android:id="@+id/textView5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="75dp"
+            android:layout_marginTop="775dp"
+            android:text="No Route Found"
+            android:textAlignment="viewStart"
+            android:textColor="#001E50"
+            android:textSize="20sp"
+            android:textStyle="bold" />-->
+        <!--android:text="1 hr 4 min (64.3 miles)"-->
+
+        <!--<TextView
+            android:id="@+id/safeView"
+            android:layout_width="50dp"
+            android:layout_height="35dp"
+            android:layout_marginStart="345dp"
+            android:layout_marginTop="770dp"
+            android:background="@drawable/rounded_safe"
+            android:gravity="center"
+            android:padding="8dp"
+            android:text="Safe"
+            android:textColor="#FFFFFF"
+            android:visibility="invisible" />-->
+
+        <!--<TextView
+            android:id="@+id/textView6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="75dp"
+            android:layout_marginTop="830dp"
+            android:text="No Route Found"
+            android:textAlignment="viewStart"
+            android:textColor="#001E50"
+            android:textSize="20sp"
+            android:textStyle="bold" />-->
+        <!--android:text="1 hr 48 min (70.9 miles)"-->
+
+
+        <!--<TextView
+            android:id="@+id/dangerView"
+            android:layout_width="75dp"
+            android:layout_height="35dp"
+            android:layout_marginStart="325dp"
+            android:layout_marginTop="825dp"
+            android:background="@drawable/rounded_buttoncorners"
+            android:gravity="center"
+            android:padding="8dp"
+            android:text="Danger"
+            android:textColor="#FFFFFF"
+            android:visibility="invisible" />-->
+
+        <!--<View
+            android:id="@+id/view10"
+            android:layout_width="360dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="40dp"
+            android:layout_marginTop="768dp"
+            android:background="@drawable/rounded_rect_frame"
+            android:visibility="invisible" />-->
+
+        <!--<Button
+            android:id="@+id/safeButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#008000"
+            android:hapticFeedbackEnabled="true"
+            android:text="Safe"
+            android:textColor="#FFFFFF"
+            android:translationX="315dp"
+            android:translationY="760dp" />-->
+
+        <!--<Button
+            android:id="@+id/dangerButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="#FF0000"
+            android:hapticFeedbackEnabled="true"
+            android:text="Danger"
+            android:textColor="#FFFFFF"
+            android:translationX="315dp"
+            android:translationY="820dp" />-->
+    </RelativeLayout>
+</FrameLayout>

@@ -1,0 +1,20 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#BEC8C4C4" />
+    <corners android:radius="16dp" />
+</shape>
+
+<!--<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <solid android:color="#CFEFE9E7" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <solid android:color="#33000000" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+</layer-list>-->
+

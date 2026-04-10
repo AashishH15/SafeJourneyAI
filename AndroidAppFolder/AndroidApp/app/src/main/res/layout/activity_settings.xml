@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Settings Text -->
+    <TextView
+        android:id="@+id/settingsText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="125dp"
+        android:layout_marginTop="200dp"
+        android:text="@string/settings"
+        android:textColor="#001E50"
+        android:textSize="34sp"
+        android:textStyle="bold" />
+
+    <!-- Weather Button -->
+    <ImageButton
+        android:id="@+id/imageButton"
+        style="?android:attr/borderlessButtonStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="115dp"
+        android:layout_marginTop="250dp"
+        android:src="@drawable/baseline_thunderstorm_24" />
+
+    <!-- Car Hazard Button (IDK what this does) -->
+    <ImageButton
+        android:id="@+id/imageButton2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="210dp"
+        android:layout_marginTop="250dp"
+        style="?android:attr/borderlessButtonStyle"
+        android:src="@drawable/baseline_car_crash_24" />
+
+    <!-- Gas Station switch/toggle -->
+    <Switch
+        android:id="@+id/gasSwitch"
+        android:layout_width="100dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="100dp"
+        android:layout_marginTop="400dp"
+        android:text="@string/gas"
+        android:layout_centerHorizontal="true"/>
+
+    <!-- Safe Journey AI Switch/toggle -->
+    <Switch
+        android:id="@+id/safeJourneySwitch"
+        android:layout_width="wrap_content"
+        android:layout_height="50dp"
+        android:layout_marginStart="100dp"
+        android:layout_marginTop="500dp"
+        android:text="@string/safeJourneyAI"
+        android:layout_centerHorizontal="true"/>
+
+    <!-- Back Button -->
+    <Button
+        android:id="@+id/backButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/back"
+        android:layout_marginStart="155dp"
+        android:layout_marginTop="700dp"
+        android:layout_centerHorizontal="true"/>
+
+    <!-- Slider for Safe Journey AI option-->
+    <SeekBar
+        android:id="@+id/seekBar"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="100dp"
+        android:layout_marginTop="550dp" />
+
+
+</RelativeLayout>

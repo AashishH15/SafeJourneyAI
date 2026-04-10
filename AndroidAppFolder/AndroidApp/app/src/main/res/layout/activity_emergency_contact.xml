@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Volkswagen Logo -->
+    <ImageView
+        android:id="@+id/volkswagenLogo"
+        android:layout_width="101dp"
+        android:layout_height="96dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="150dp"
+        android:layout_marginTop="50dp"
+        android:src="@drawable/ic_volkswagen_logo" />
+
+    <!-- Emergency Contact Info Text -->
+    <TextView
+        android:id="@+id/safeJourneyText"
+        android:layout_width="300dp"
+        android:layout_height="85dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="125dp"
+        android:layout_marginTop="170dp"
+        android:text="@string/emergencyContactInfo"
+        android:textAlignment="center"
+        android:textColor="#001E50"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+    <!-- Name input box -->
+    <EditText
+        android:id="@+id/nameEditText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="350dp"
+        android:ems="10"
+        android:inputType="textPersonName"
+        android:layout_centerHorizontal="true"/>
+
+    <!-- Name text -->
+    <TextView
+        android:id="@+id/nameText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="105dp"
+        android:layout_marginTop="330dp"
+        android:text="@string/name" />
+
+
+    <!-- Phone number input box -->
+    <EditText
+        android:id="@+id/phoneEditText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="450dp"
+        android:ems="10"
+        android:inputType="phone" />
+
+    <!-- Cell Phone text -->
+    <TextView
+        android:id="@+id/cellPhoneText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="105dp"
+        android:layout_marginTop="430dp"
+        android:text="@string/cellPhone" />
+
+    <!-- Continue Button -->
+    <Button
+        android:id="@+id/continueButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="155dp"
+        android:layout_marginTop="700dp"
+        android:text="@string/continueString" />
+
+
+</RelativeLayout>

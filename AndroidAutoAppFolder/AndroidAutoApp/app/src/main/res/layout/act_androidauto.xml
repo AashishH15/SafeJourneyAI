@@ -1,0 +1,1250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:mapbox="http://schemas.mapbox.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <!-- android:id="@+id/deviceScreen" -->
+
+
+    <!-- Compose View that allows the program to use these layouts -->
+    <androidx.compose.ui.platform.ComposeView
+        android:id="@+id/compose_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.mapbox.maps.MapView
+            android:id="@+id/mapView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hapticFeedbackEnabled="true"
+            mapbox:mapbox_cameraTargetLat="40.73581"
+            mapbox:mapbox_cameraTargetLng="-73.99155"
+            mapbox:mapbox_cameraZoom="11" />
+
+    </RelativeLayout>
+
+    <!-- Search Bar -->
+    <!--<androidx.cardview.widget.CardView
+        android:id="@+id/searchCardView"
+        android:layout_width="400dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="49dp"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="4dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="1dp"
+        android:layout_marginTop="16dp"
+
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:cardBackgroundColor="@android:color/white">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="10dp"
+            android:gravity="center_vertical"
+            >
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="volkswagen icon"
+                android:src="@drawable/volkswagen4"
+                />
+
+            <EditText
+                android:id="@+id/query_text"
+                android:layout_width="match_parent"
+                android:layout_height="20dp"
+                android:layout_margin="0dp"
+                android:layout_weight="1"
+                android:drawablePadding="12dp"
+                android:hint="Search here"
+                android:background="@null"
+                android:textColor="@android:color/black"
+                android:textSize="16sp"
+                android:paddingStart="5dp"
+                android:paddingEnd="1dp"
+                android:inputType="text" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>-->
+
+    <!-- Search Results View -->
+    <!--<com.mapbox.search.ui.view.SearchResultsView
+        android:id="@+id/search_results_view1"
+        android:layout_width="400dp"
+        android:layout_height="0dp"
+        android:background="@android:color/white"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/searchCardView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="-15dp"
+        />-->
+
+    <!-- Back Button -->
+    <!--    <Button
+            android:id="@+id/backButton1"
+            android:text="Back"
+            android:background="@drawable/rounded_corners"
+            android:backgroundTint="#001E50"
+            android:textColor="#FFF"
+            android:translationX="65dp"
+            android:layout_width="wrap_content"
+            android:layout_height="45dp"
+            app:layout_constraintTop_toBottomOf="@+id/initialScreen"
+            tools:ignore="MissingConstraints" />-->
+
+    <!-- Gas Button -->
+    <ImageButton
+        android:id="@+id/gasButton"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/mapbox_bg_circle"
+        android:backgroundTint="#FFFFFF"
+        android:padding="8dp"
+        android:elevation="4dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/gas_icon"
+        app:layout_constraintBottom_toTopOf="@+id/evButton"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- EV Button -->
+    <ImageButton
+        android:id="@+id/evButton"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/mapbox_bg_circle"
+        android:backgroundTint="#FFFFFF"
+        android:padding="8dp"
+        android:elevation="4dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/charging_station"
+        app:layout_constraintBottom_toTopOf="@+id/parkingButton"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Parking Button -->
+    <ImageButton
+        android:id="@+id/parkingButton"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/mapbox_bg_circle"
+        android:backgroundTint="#FFFFFF"
+        android:padding="8dp"
+        android:elevation="4dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/parking"
+        app:layout_constraintBottom_toTopOf="@+id/zoomInButton"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Recenter button on top, initially hidden -->
+    <!--<ImageButton
+        android:id="@+id/recenter_button"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginBottom="10dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/recenter"
+        android:scaleType="centerInside"
+        android:src="@drawable/navigation"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@+id/zoomInButton"
+        app:layout_constraintEnd_toEndOf="parent" />-->
+
+    <!-- Zoom In Button -->
+    <Button
+        android:id="@+id/zoomInButton"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/roundedblue_buttoncorners"
+        android:text="+"
+        android:textAlignment="center"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:elevation="4dp"
+        app:layout_constraintBottom_toTopOf="@+id/zoomOutButton"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Zoom Out Bottom -->
+    <Button
+        android:id="@+id/zoomOutButton"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/roundedblue_buttoncorners"
+        android:text="-"
+        android:textAlignment="center"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:elevation="4dp"
+        app:layout_constraintBottom_toTopOf="@+id/userReportedHazardButton"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- User Reported Hazard Button -->
+    <ImageButton
+        android:id="@+id/userReportedHazardButton"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/roundedblue_buttoncorners"
+        android:padding="8dp"
+        android:src="@drawable/ic_hazard"
+        android:tint="#FFFFFF"
+        android:elevation="4dp"
+        android:scaleType="fitCenter"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:ignore="UseAppTint" />
+
+    <!-- Volkswagen Logo -->
+    <ImageView
+        android:id="@+id/volkswagenLogo"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/ic_volkswagen_logo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Safe Journey AI 2.0 Text -->
+    <TextView
+        android:id="@+id/safeJourneyA2Text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:text="@string/safeJourneyAI2"
+        android:textColor="#001E50"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/volkswagenLogo"
+        app:layout_constraintStart_toEndOf="@+id/volkswagenLogo"
+        app:layout_constraintTop_toTopOf="@+id/volkswagenLogo" />
+
+    <!-- Route map screen -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/routeMapInfo"
+        android:layout_width="320dp"
+        android:layout_height="280dp"
+        android:background="@drawable/rounded_blue"
+        android:elevation="8dp"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginStart="16dp">
+
+        <!-- Icons Section -->
+        <LinearLayout
+            android:id="@+id/iconGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@+id/CircleImageView1"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginTop="8dp"
+                android:src="@drawable/ic_circle" />
+
+            <ImageView
+                android:id="@+id/arrowImageView1"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginTop="8dp"
+                android:rotation="90"
+                android:src="@drawable/ic_arrow" />
+
+            <ImageView
+                android:id="@+id/pinImageView1"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginTop="8dp"
+                android:src="@drawable/ic_pinpoint" />
+        </LinearLayout>
+
+        <!-- Your Location (Origin) EditText -->
+        <EditText
+            android:id="@+id/originEditText"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/rounded_corners"
+            android:elevation="4dp"
+            android:hint="@string/yourLocation"
+            android:inputType="text"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:textColorHint="@color/black"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/iconGroup"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Search Results View (Origin) -->
+        <com.mapbox.search.ui.view.SearchResultsView
+            android:id="@+id/origin_results_view"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="4dp"
+            android:background="@android:color/white"
+            android:elevation="24dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@id/originEditText"
+            app:layout_constraintStart_toStartOf="@id/originEditText"
+            app:layout_constraintTop_toBottomOf="@id/originEditText" />
+
+        <!-- Your Destination EditText -->
+        <EditText
+            android:id="@+id/destEditText"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/rounded_corners"
+            android:elevation="4dp"
+            android:hint="@string/destination"
+            android:inputType="text"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:textColorHint="@color/black"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/iconGroup"
+            app:layout_constraintTop_toBottomOf="@id/originEditText" />
+
+        <!-- Search Results View (Destination) -->
+        <com.mapbox.search.ui.view.SearchResultsView
+            android:id="@+id/dest_results_view"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="4dp"
+            android:background="@android:color/white"
+            android:elevation="16dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@id/destEditText"
+            app:layout_constraintStart_toStartOf="@id/destEditText"
+            app:layout_constraintTop_toBottomOf="@id/destEditText" />
+
+        <!-- Route Option Container -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/routeOptionsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:layout_constraintTop_toBottomOf="@id/destEditText">
+
+            <!-- Route One Selection -->
+            <FrameLayout
+                android:id="@+id/routeOneContainer"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:layout_marginEnd="8dp"
+                app:layout_constraintEnd_toStartOf="@+id/routeOneButton"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <ImageView
+                    android:id="@+id/routeOneSelection"
+                    android:layout_width="match_parent"
+                    android:layout_height="36dp"
+                    android:src="@drawable/rounded_rect_frame"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/routeOneText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="12dp"
+                    android:text="@string/route1"
+                    android:textAlignment="viewStart"
+                    android:textColor="#001E50"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+            </FrameLayout>
+
+            <!-- Route One Button -->
+            <Button
+                android:id="@+id/routeOneButton"
+                android:layout_width="80dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="4dp"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/roundedblue_buttoncorners"
+                android:elevation="2dp"
+                android:text="Route 1"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                app:layout_constraintBottom_toBottomOf="@+id/routeOneContainer"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/routeOneContainer" />
+
+            <!-- Route Two Container -->
+            <FrameLayout
+                android:id="@+id/routeTwoContainer"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:layout_marginEnd="8dp"
+                app:layout_constraintEnd_toStartOf="@+id/routeTwoButton"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/routeOneContainer">
+
+                <ImageView
+                    android:id="@+id/routeTwoSelection"
+                    android:layout_width="match_parent"
+                    android:layout_height="36dp"
+                    android:src="@drawable/rounded_rect_frame"
+                    android:visibility="invisible" />
+
+                <TextView
+                    android:id="@+id/routeTwoText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="12dp"
+                    android:text="@string/route1"
+                    android:textAlignment="viewStart"
+                    android:textColor="#001E50"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+            </FrameLayout>
+
+            <!-- Route Two Button -->
+            <Button
+                android:id="@+id/routeTwoButton"
+                android:layout_width="80dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="4dp"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/roundedblue_buttoncorners"
+                android:elevation="2dp"
+                android:text="Route 2"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                app:layout_constraintBottom_toBottomOf="@+id/routeTwoContainer"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/routeTwoContainer" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Bottom Buttons -->
+        <LinearLayout
+            android:id="@+id/bottomButtonsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <!-- Start Button -->
+            <Button
+                android:id="@+id/startButton"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/roundedblue_buttoncorners"
+                android:elevation="2dp"
+                android:text="@string/start"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:layout_marginStart="0dp" />
+
+            <!-- Reroute Button -->
+            <Button
+                android:id="@+id/rerouteButton1"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_marginStart="4dp"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/roundedblue_buttoncorners"
+                android:elevation="2dp"
+                android:text="Reroute"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp" />
+
+            <!-- Avoidance Button -->
+            <Button
+                android:id="@+id/avoidanceButton"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_marginStart="4dp"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/roundedblue_buttoncorners"
+                android:elevation="2dp"
+                android:text="Avoid"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp" />
+
+            <!-- Steps Button -->
+            <Button
+                android:id="@+id/stepsButton"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/roundedblue_buttoncorners"
+                android:elevation="2dp"
+                android:text="@string/steps"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/stepsScreen"
+        android:layout_width="320dp"
+        android:layout_height="280dp"
+        android:background="@drawable/rounded_blue"
+        android:elevation="8dp"
+        android:padding="16dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/routeMapInfo"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginStart="16dp">
+
+        <!-- Header Section -->
+        <LinearLayout
+            android:id="@+id/stepsHeaderContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <!-- Steps Text -->
+            <TextView
+                android:id="@+id/stepText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/steps"
+                android:textColor="#001E50"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <!-- Close button (exit button) -->
+            <ImageButton
+                android:id="@+id/closeButton"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/mapbox_bg_circle"
+                android:padding="8dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_close" />
+        </LinearLayout>
+
+        <!-- Steps Content -->
+        <ScrollView
+            android:id="@+id/scrollView2"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/rounded_corners"
+            android:backgroundTint="#F5F5F5"
+            android:padding="8dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/stepsHeaderContainer">
+
+            <TextView
+                android:id="@+id/stepTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="8dp"
+                android:textColor="#001E50"
+                android:textSize="16sp" />
+        </ScrollView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Avoidance waypoint screen -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/avoidanceWaypointScreen"
+        android:layout_width="320dp"
+        android:layout_height="380dp"
+        android:background="@drawable/rounded_blue"
+        android:elevation="8dp"
+        android:padding="16dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginStart="16dp">
+
+        <!-- Icons Section -->
+        <LinearLayout
+            android:id="@+id/iconGroup2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@+id/CircleImageView2"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginTop="8dp"
+                android:src="@drawable/ic_circle" />
+
+            <ImageView
+                android:id="@+id/arrowImageView2"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginTop="8dp"
+                android:rotation="90"
+                android:src="@drawable/ic_arrow" />
+
+            <ImageView
+                android:id="@+id/pinImageView2"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginTop="8dp"
+                android:src="@drawable/ic_pinpoint" />
+        </LinearLayout>
+
+        <!-- Your Location (Origin) EditText 2-->
+        <EditText
+            android:id="@+id/originEditText2"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/rounded_corners"
+            android:elevation="4dp"
+            android:hint="@string/yourLocation"
+            android:inputType="text"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:textColorHint="@color/black"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/iconGroup2"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Search Results View (Origin) -->
+        <com.mapbox.search.ui.view.SearchResultsView
+            android:id="@+id/origin_results_view2"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="4dp"
+            android:background="@android:color/white"
+            android:elevation="6dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@id/originEditText2"
+            app:layout_constraintStart_toStartOf="@id/originEditText2"
+            app:layout_constraintTop_toBottomOf="@id/originEditText2" />
+
+        <!-- Your Destination EditText 2-->
+        <EditText
+            android:id="@+id/destEditText2"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/rounded_corners"
+            android:elevation="4dp"
+            android:hint="@string/destination"
+            android:inputType="text"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:textColorHint="@color/black"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/iconGroup2"
+            app:layout_constraintTop_toBottomOf="@id/originEditText2" />
+
+        <!-- Search Results View (Destination) -->
+        <com.mapbox.search.ui.view.SearchResultsView
+            android:id="@+id/dest_results_view2"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="4dp"
+            android:background="@android:color/white"
+            android:elevation="3dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@id/destEditText2"
+            app:layout_constraintStart_toStartOf="@id/destEditText2"
+            app:layout_constraintTop_toBottomOf="@id/destEditText2" />
+
+        <!-- Route Options Container -->
+        <LinearLayout
+            android:id="@+id/routeOptionsContainer2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical"
+            app:layout_constraintTop_toBottomOf="@id/destEditText2">
+
+            <!-- Route One Container -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/routeOneContainer2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp">
+
+                <!-- Route One Frame -->
+                <FrameLayout
+                    android:id="@+id/routeOneFrame"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_marginEnd="8dp"
+                    app:layout_constraintEnd_toStartOf="@+id/routeOneButton1"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <ImageView
+                        android:id="@+id/routeOneSelection1"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/rounded_rect_frame"
+                        android:visibility="visible" />
+
+                    <TextView
+                        android:id="@+id/routeOneText1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginStart="12dp"
+                        android:text="29.5 miles (30.8 min)"
+                        android:textAlignment="viewStart"
+                        android:textColor="#001E50"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+                </FrameLayout>
+
+                <!-- Route One Button -->
+                <Button
+                    android:id="@+id/routeOneButton1"
+                    android:layout_width="85dp"
+                    android:layout_height="44dp"
+                    android:background="@drawable/roundedblue_buttoncorners"
+                    android:elevation="2dp"
+                    android:text="Route 1"
+                    android:textAllCaps="false"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- Route Two Container -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/routeTwoContainer2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp">
+
+                <!-- Route Two Frame -->
+                <FrameLayout
+                    android:id="@+id/routeTwoFrame"
+                    android:layout_width="0dp"
+                    android:layout_height="44dp"
+                    android:layout_marginEnd="8dp"
+                    app:layout_constraintEnd_toStartOf="@+id/routeTwoButton1"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <ImageView
+                        android:id="@+id/routeTwoSelection1"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/rounded_rect_frame"
+                        android:visibility="invisible" />
+
+                    <TextView
+                        android:id="@+id/routeTwoText1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginStart="12dp"
+                        android:text="29.0 miles (31.8 min)"
+                        android:textAlignment="viewStart"
+                        android:textColor="#001E50"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+                </FrameLayout>
+
+                <!-- Route Two Button -->
+                <Button
+                    android:id="@+id/routeTwoButton1"
+                    android:layout_width="85dp"
+                    android:layout_height="44dp"
+                    android:background="@drawable/roundedblue_buttoncorners"
+                    android:elevation="2dp"
+                    android:text="Route 2"
+                    android:textAllCaps="false"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+
+        <!-- Waypoint Button Container -->
+        <LinearLayout
+            android:id="@+id/waypointButtonContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toTopOf="@+id/bottomButtonsContainer2"
+            app:layout_constraintTop_toBottomOf="@+id/routeOptionsContainer2"
+            app:layout_constraintVertical_bias="0.0">
+
+            <!-- Add Avoidance Waypoint Button -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="32dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="+"
+                    android:textColor="#001E50"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginEnd="8dp"/>
+
+                <Button
+                    android:id="@+id/avoidWaypointButton"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/mapbox_bg_circle"
+                    android:backgroundTint="#BEC8C4C4"
+                    android:elevation="2dp"
+                    android:foreground="@drawable/ic_pinpoint"
+                    android:textAlignment="center" />
+            </LinearLayout>
+
+            <!-- Delete Avoidance Waypoint Button -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="32dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="-"
+                    android:textColor="#001E50"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginEnd="8dp"/>
+
+                <Button
+                    android:id="@+id/deleteWaypointButton"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/mapbox_bg_circle"
+                    android:backgroundTint="#BEC8C4C4"
+                    android:elevation="2dp"
+                    android:foreground="@drawable/ic_pinpoint"
+                    android:hapticFeedbackEnabled="true"
+                    android:textAlignment="center" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Bottom Buttons Container -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/bottomButtonsContainer2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <!-- Start Button -->
+            <Button
+                android:id="@+id/startButton1"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_marginEnd="16dp"
+                android:background="@drawable/roundedblue_buttoncorners"
+                android:elevation="2dp"
+                android:text="@string/start"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/closeButton1"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <!-- Close button (exit button) -->
+            <ImageButton
+                android:id="@+id/closeButton1"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="@drawable/mapbox_bg_circle"
+                android:elevation="2dp"
+                android:padding="10dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_close"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/rerouteButton"
+                app:layout_constraintStart_toEndOf="@+id/startButton1"
+                app:layout_constraintTop_toTopOf="@+id/startButton1" />
+
+            <!-- Reroute Button -->
+            <Button
+                android:id="@+id/rerouteButton"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_marginStart="16dp"
+                android:background="@drawable/roundedblue_buttoncorners"
+                android:elevation="2dp"
+                android:text="Reroute"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/closeButton1" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Driving screen -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/drivingScreen"
+        android:layout_width="320dp"
+        android:layout_height="280dp"
+        android:background="@drawable/rounded_blue"
+        android:visibility="gone"
+        android:elevation="8dp"
+        android:padding="16dp"
+        android:layout_marginStart="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- Arrival Time TextView -->
+        <TextView
+            android:id="@+id/etaTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:text="CLOCK"
+            android:textColor="#001E50"
+            android:textSize="20dp"
+            android:visibility="visible"
+            app:layout_constraintBottom_toTopOf="@+id/arrTimeTextView1"
+            app:layout_constraintEnd_toStartOf="@+id/arrTimeTextView"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Arrival Time Text TextView -->
+        <TextView
+            android:id="@+id/arrTimeTextView1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:text="arrival"
+            android:textColor="#001E50"
+            android:textSize="12dp"
+            android:visibility="visible"
+            app:layout_constraintBottom_toTopOf="@+id/endRouteButton"
+            app:layout_constraintEnd_toEndOf="@id/etaTextView"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="@id/etaTextView" />
+
+        <!-- Time Remaining TextView -->
+        <TextView
+            android:id="@+id/arrTimeTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:text="TIME"
+            android:textColor="#001E50"
+            android:textSize="20dp"
+            android:visibility="visible"
+            app:layout_constraintBottom_toTopOf="@+id/TimeRemainingTextView"
+            app:layout_constraintEnd_toStartOf="@+id/milesLeftTextView"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/etaTextView" />
+
+        <!-- Time Remaining TextView -->
+        <TextView
+            android:id="@+id/TimeRemainingTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:text="time"
+            android:textColor="#001E50"
+            android:textSize="12dp"
+            android:visibility="visible"
+            app:layout_constraintBottom_toTopOf="@+id/endRouteButton"
+            app:layout_constraintEnd_toEndOf="@id/arrTimeTextView"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="@id/arrTimeTextView" />
+
+        <!-- Miles Remaining TextView -->
+        <TextView
+            android:id="@+id/milesLeftTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:text="MILES"
+            android:textColor="#001E50"
+            android:textSize="20dp"
+            android:visibility="visible"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/arrTimeTextView"
+            app:layout_constraintBottom_toTopOf="@+id/milesRemainingTextView"
+            tools:layout_editor_absoluteY="114dp" />
+
+        <!-- Time Remaining TextView -->
+        <TextView
+            android:id="@+id/milesRemainingTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:text="miles"
+            android:textColor="#001E50"
+            android:textSize="12dp"
+            android:visibility="visible"
+            app:layout_constraintBottom_toTopOf="@+id/endRouteButton"
+            app:layout_constraintEnd_toEndOf="@id/milesLeftTextView"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="@id/milesLeftTextView" />
+
+
+        <!-- Route Button -->
+        <Button
+            android:id="@+id/endRouteButton"
+            android:layout_width="214dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="28dp"
+            android:layout_marginEnd="32dp"
+            android:layout_marginBottom="28dp"
+            android:background="@drawable/rounded_danger"
+            android:text="End Route"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:translationY="10dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent" />
+
+
+        <com.mapbox.navigation.ui.components.maneuver.view.MapboxManeuverView
+            android:id="@+id/maneuverView"
+            android:layout_width="400dp"
+            android:layout_height="100dp"
+            android:layout_marginStart="15dp"
+            android:scaleX="0.7"
+            android:scaleY="0.7"
+            android:visibility="visible"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+        </com.mapbox.navigation.ui.components.maneuver.view.MapboxManeuverView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- User reported hazard screen -->
+    <ScrollView
+        android:id="@+id/userHazardScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:elevation="16dp"
+        android:visibility="gone"
+        android:background="#99000000"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:id="@+id/userReportedHazardLayout"
+                android:layout_width="480dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_gravity="center"
+                android:background="@drawable/rounded_corners"
+                android:backgroundTint="#F5F7FA">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="16dp"
+                    android:gravity="center"
+                    android:text="Report Road Hazard"
+                    android:textColor="#001E50"
+                    android:textSize="26sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:letterSpacing="0.02" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="24dp"
+                    android:paddingBottom="20dp">
+
+                    <Button
+                        android:id="@+id/potholeButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="64dp"
+                        android:layout_marginVertical="4dp"
+                        android:background="@drawable/roundedblue_buttoncorners"
+                        android:backgroundTint="#2D5BDE"
+                        android:text="Pothole"
+                        android:drawableStart="@drawable/ic_hazard"
+                        android:drawablePadding="16dp"
+                        android:padding="12dp"
+                        android:gravity="start|center_vertical"
+                        android:textAllCaps="false"
+                        android:textColor="#FFFFFF"
+                        android:textSize="18sp" />
+
+                    <Button
+                        android:id="@+id/accidentButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="64dp"
+                        android:layout_marginVertical="4dp"
+                        android:background="@drawable/roundedblue_buttoncorners"
+                        android:backgroundTint="#D92F48"
+                        android:text="Accident"
+                        android:drawableStart="@drawable/ic_hazard"
+                        android:drawablePadding="16dp"
+                        android:padding="12dp"
+                        android:gravity="start|center_vertical"
+                        android:textAllCaps="false"
+                        android:textColor="#FFFFFF"
+                        android:textSize="18sp" />
+
+                    <Button
+                        android:id="@+id/stoppedCarButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="64dp"
+                        android:layout_marginVertical="4dp"
+                        android:background="@drawable/roundedblue_buttoncorners"
+                        android:backgroundTint="#E88D25"
+                        android:text="Stopped Vehicle"
+                        android:drawableStart="@drawable/ic_hazard"
+                        android:drawablePadding="16dp"
+                        android:padding="12dp"
+                        android:gravity="start|center_vertical"
+                        android:textAllCaps="false"
+                        android:textColor="#FFFFFF"
+                        android:textSize="18sp" />
+
+                    <Button
+                        android:id="@+id/policeButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="64dp"
+                        android:layout_marginVertical="4dp"
+                        android:background="@drawable/roundedblue_buttoncorners"
+                        android:backgroundTint="#345AA8"
+                        android:text="Police Activity"
+                        android:drawableStart="@drawable/ic_hazard"
+                        android:drawablePadding="16dp"
+                        android:padding="12dp"
+                        android:gravity="start|center_vertical"
+                        android:textAllCaps="false"
+                        android:textColor="#FFFFFF"
+                        android:textSize="18sp" />
+
+                    <Button
+                        android:id="@+id/otherButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="64dp"
+                        android:layout_marginVertical="4dp"
+                        android:background="@drawable/roundedblue_buttoncorners"
+                        android:backgroundTint="#42A5A8"
+                        android:text="Other Hazard"
+                        android:drawableStart="@drawable/ic_hazard"
+                        android:drawablePadding="16dp"
+                        android:padding="12dp"
+                        android:gravity="start|center_vertical"
+                        android:textAllCaps="false"
+                        android:textColor="#FFFFFF"
+                        android:textSize="18sp" />
+
+                    <Button
+                        android:id="@+id/hazardBackButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:layout_marginTop="12dp"
+                        android:background="@drawable/roundedblue_buttoncorners"
+                        android:backgroundTint="#1F2735"
+                        android:text="Cancel"
+                        android:textAllCaps="false"
+                        android:textColor="#FFFFFF"
+                        android:textSize="18sp"
+                        android:drawableStart="@android:drawable/ic_menu_close_clear_cancel"
+                        android:drawablePadding="12dp"
+                        android:padding="12dp"
+                        android:gravity="start|center_vertical" />
+                </LinearLayout>
+            </LinearLayout>
+        </FrameLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
