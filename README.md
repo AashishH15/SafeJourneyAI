@@ -1,5 +1,7 @@
 # Safe Journey AI 2.0
 
+> **Quick start:** see [docs/QUICK_START.md](docs/QUICK_START.md) for a condensed Backend + Android checklist.
+
 This is the Spring Semester 2025 Team Volkswagen's Capstone Project at Michigan State University
 
 ## Description
